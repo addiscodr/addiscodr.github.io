@@ -36,7 +36,7 @@ I'm a **A Mobile App Developer** focused on building clean, scalable, and user-f
 | NodeJS    |  Isar    |  BloC      |  Git & GitHub  |
 | ExpressJS  |   SQLite  |    GetX     |   ChatGPT    |
 |    Kotlin  |   SQFlite    |           | Gemini AI   |
-|  Jetpack Compose  | SQLDelight   |           | The Linux Command Line    |  
+|  Jetpack Compose  | Serverpod  |           | The Linux Command Line    |  
 |    Ktor   |   Room Database     |                 |        |
 |  JavaScript      |         |                 |        |
 |   HTML5     |         |                 |        |
