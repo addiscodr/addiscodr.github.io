@@ -33,12 +33,12 @@ I'm a **A Flutter Mobile Developer** focused on building clean, scalable, and us
 |  Dart   | Firebase    |  Provider      |  VS Code  |
 |  Flutter |    Supabase          |  Riverpod  | Android Studio  |
 | Serverpod    |  Isar    |  BloC      |  Git & GitHub  |
-| Express.js  |   SQLite  |    GetX     |   ChatGPT    |
-| JavaScript|   SQFlite    |           | Gemini AI   |
-|  HTML3  | |           | The Linux Command Line    |  
-|  CSS5     |       |                 |        |
-|   Node.js  |         |                 |        |
-|        |         |                 |        |
+| Node.js  |   SQLite  |    GetX     |   ChatGPT    |
+| Express.js |   SQFlite    |           | Gemini AI   |
+|  JavaScript  | |           | The Linux Command Line    |  
+|   HTML3    |       |                 |        |
+| CSS5   |         |                 |        |
+|         |         |                 |        |
 |         |         |                 |       |
 
 
