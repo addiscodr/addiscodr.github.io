@@ -2,8 +2,7 @@
 I'm a **A Mobile App Developer** focused on building clean, scalable, and user-friendly applications.
 
 ###  💼 What I Do
-- Native App Development targeting Android platform using Jetpack Compose framework
-- Multi-Platform App Development targeting Android and iOS platforms using Flutter framework
+- Multi-Platform App Development mainly targeting Android and iOS platforms using 
 - App Development in networking environment 
 - App Development using REST APIs  
 - Full Stack App Development
