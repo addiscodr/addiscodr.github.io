@@ -2,7 +2,7 @@
 I'm a **A Flutter Mobile App Developer** focused on building clean, scalable, and user-friendly applications.
 
 ###  💼 What I Do
-- Multi-Platform App Development mainly targeting Android and iOS platforms using 
+- Multi-Platform App Development mainly targeting Android and iOS platforms 
 - App Development in networking environment 
 - App Development using REST APIs  
 - Full Stack App Development
