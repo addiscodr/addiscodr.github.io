@@ -38,8 +38,7 @@ I'm a **A Flutter Mobile Developer** focused on building clean, scalable, and us
 |  JavaScript  | |           | The Linux Command Line    |  
 |   HTML3    |       |                 |        |
 | CSS5   |         |                 |        |
-|         |         |                 |        |
-|         |         |                 |       |
+
 
 
 
