@@ -35,9 +35,9 @@ I'm a **A Mobile App Developer** focused on building clean, scalable, and user-f
 |  Flutter |    Supabase          |  Riverpod  | Android Studio  |
 | NodeJS    |  Isar    |  BloC      |  Git & GitHub  |
 | ExpressJS  |   SQLite  |    GetX     |   ChatGPT    |
-|    Kotlin  |   SQFlite    |           | Gemini AI   |
-|  Jetpack Compose  | Serverpod  |           | The Linux Command Line    |  
-|    Ktor   |   Room Database     |                 |        |
+|     |   SQFlite    |           | Gemini AI   |
+|    | Serverpod  |           | The Linux Command Line    |  
+|       |       |                 |        |
 |  JavaScript      |         |                 |        |
 |   HTML5     |         |                 |        |
 |    CSS3       |         |                 |       |
