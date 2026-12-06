@@ -1,5 +1,5 @@
 ## 👋 Hi, I'm Esayas
-I'm a **A Mobile App Developer** focused on building clean, scalable, and user-friendly applications.
+I'm a **A Flutter Mobile App Developer** focused on building clean, scalable, and user-friendly applications.
 
 ###  💼 What I Do
 - Multi-Platform App Development mainly targeting Android and iOS platforms using 
