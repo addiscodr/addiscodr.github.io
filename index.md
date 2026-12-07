@@ -28,7 +28,7 @@ I'm a **A Flutter Mobile Developer** focused on building clean, scalable, and us
 
 ### 📺 Technological Skills
 
-| Languages and Frameworks | Databases & Networking       | State Management Tools | Other Dev Tools  |    
+| Languages and Frameworks | Databases   | State Management Tools | Other Dev Tools  |    
 | :---    | :-------:      |  :-----------:  | ----:        |
 |  Dart   | Firebase    |  Provider      |  VS Code  |
 |  Flutter |    Supabase          |  Riverpod  | Android Studio  |
