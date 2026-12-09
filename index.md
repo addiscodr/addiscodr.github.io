@@ -36,8 +36,8 @@ I'm a **A Flutter Mobile Developer** focused on building clean, scalable, and us
 | Node.js  |   SQLite  |    GetX     |   ChatGPT    |
 | Express.js |  PostgreSQL    |           | Gemini AI   |
 |  JavaScript  | Appwrite |           |  Docker   |  
-|   HTML3    |   MongoDB    |                 |  The Linux Command Line      |
-| CSS5   |         |                 |        |
+|   HTML5    |   MongoDB    |                 |  The Linux Command Line      |
+| CSS3   |         |                 |        |
 
 
 
