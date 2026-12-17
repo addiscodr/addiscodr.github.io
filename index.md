@@ -30,10 +30,10 @@ I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and 
 
 | Languages and Frameworks | Databases   | State Management Tools | Other Dev Tools  |    
 | :---    | :-------:      |  :-----------:  | ----:        |
-|  Dart   | Firebase    |  Provider      |  VS Code  |
-|  Flutter |    Supabase          |  Riverpod  | Android Studio  |
-| Serverpod    |  Isar    |  BloC      |  Git & GitHub  |
-| React.js  |   SQFlite  |    GetX     |   ChatGPT    |
+|  Dart   | Firebase    | Riverpod      |  VS Code  |
+|  Flutter |    Supabase          | BloC   | Android Studio  |
+| Serverpod    |  Isar    |   GetX      |  Git & GitHub  |
+| React.js  |   SQFlite  |        |   ChatGPT    |
 | Node.js  |  PostgreSQL    |           | Gemini AI   |
 | Express.js    | Appwrite |           |  Docker   |  
 | JavaScript      |   MongoDB    |                 |  The Linux Command Line      |
