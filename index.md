@@ -38,7 +38,7 @@ I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and 
 | Express.js    | PostgreSQL |           |  Docker   |  
 | JavaScript      |   Appwrite    |                 |  The Linux Command Line      |
 | HTML5   |    MongoDB     |                 |        |
-|  CSS3     |        |   |       |
+|  CSS3     |  Hive      |   |       |
 
 
 
