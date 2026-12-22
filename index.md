@@ -2,7 +2,7 @@
 I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and user-friendly applications.
 
 ###  💼 What I Do
-- Multi-Platform App Development mainly targeting Android and iOS platforms 
+- Multi-Platform App Development mainly targeting Android, iOS, and web platforms 
 - App Development in networking environment 
 - App Development using REST APIs  
 - Full Stack App Development
