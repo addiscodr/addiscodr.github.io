@@ -34,11 +34,11 @@ I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and 
 |  Flutter |    Supabase          | GetX   | Android Studio  |
 | Serverpod    |  Isar    |         |  Git & GitHub  |
 | React.js  |   SQFlite  |        |   ChatGPT    |
-| Node.js  |  SQLite    |           | Gemini AI   |
-| Express.js    | PostgreSQL |           |  Docker   |  
-| JavaScript      |   Appwrite    |                 |  The Linux Command Line      |
-| HTML5   |    MongoDB     |                 |        |
-|  CSS3     |  Hive      |   |       |
+| Node.js  |   PostgreSQL   |           | Gemini AI   |
+| Express.js    | Appwrite |           |  Docker   |  
+| JavaScript      |   MongoDB    |                 |  The Linux Command Line      |
+| HTML5   |     Hive    |                 |        |
+|  CSS3     |        |   |       |
 
 
 
