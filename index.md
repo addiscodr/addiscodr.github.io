@@ -36,7 +36,7 @@ I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and 
 | React.js  |   SQFlite  |        |   ChatGPT    |
 | Node.js  |   PostgreSQL   |           | Gemini AI   |
 | Express.js    | MongoDB|           |  Docker   |  
-| JavaScript      |  Hive   |                 |  The Linux Command Line      |
+| JavaScript      |    |                 |  The Linux Command Line      |
 | HTML5   |         |                 |        |
 |  CSS3     |        |   |       |
 
