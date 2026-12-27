@@ -35,9 +35,9 @@ I'm a **Flutter Mobile App Developer** focused on building clean, scalable, and 
 | Serverpod    |  Isar    |         |  Git & GitHub  |
 | React.js  |   SQFlite  |        |   ChatGPT    |
 | Node.js  |   PostgreSQL   |           | Gemini AI   |
-| Express.js    | Appwrite |           |  Docker   |  
-| JavaScript      |   MongoDB    |                 |  The Linux Command Line      |
-| HTML5   |     Hive    |                 |        |
+| Express.js    | MongoDB|           |  Docker   |  
+| JavaScript      |  Hive   |                 |  The Linux Command Line      |
+| HTML5   |         |                 |        |
 |  CSS3     |        |   |       |
 
 
